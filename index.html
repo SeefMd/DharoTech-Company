@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech - Innovative Technology Solutions</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      transition: background-color 0.4s, color 0.4s;
+    }
+
+    header {
+      background-color: #0b3d91;
+      color: #fff;
+      text-align: center;
+      padding: 50px 20px;
+      animation: fadeIn 2s ease-in-out;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    .dark-toggle {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #00a8cc;
+      border: none;
+      color: #fff;
+      padding: 8px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .dark-toggle:hover {
+      background-color: #007b9e;
+    }
+
+    nav {
+      background-color: #142850;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 10px 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00a8cc;
+    }
+
+    section {
+      background: #fff;
+      margin: 30px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      animation: slideUp 1.2s ease;
+      transition: background-color 0.4s, color 0.4s;
+    }
+
+    h2 {
+      color: #0b3d91;
+      border-bottom: 2px solid #00a8cc;
+      display: inline-block;
+      margin-bottom: 10px;
+      transition: color 0.4s;
+    }
+
+    ul li {
+      margin: 8px 0;
+    }
+
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form input[type="submit"] {
+      background-color: #0b3d91;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      padding: 10px 20px;
+      border-radius: 5px;
+    }
+
+    form input[type="submit"]:hover {
+      background-color: #00a8cc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #142850;
+      color: #fff;
+      margin-top: 40px;
+      transition: background-color 0.4s, color 0.4s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Dark Mode Styles */
+    body.dark {
+      background-color: #1a1a2e;
+      color: #f5f6fa;
+    }
+
+    body.dark header {
+      background-color: #16213e;
+    }
+
+    body.dark nav {
+      background-color: #0f3460;
+    }
+
+    body.dark section {
+      background-color: #1f4068;
+      color: #f5f6fa;
+    }
+
+    body.dark h2 {
+      color: #00a8cc;
+      border-bottom-color: #00a8cc;
+    }
+
+    body.dark footer {
+      background-color: #0f3460;
+      color: #f5f6fa;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 8px 0;
+      }
+
+      section {
+        width: 95%;
+        padding: 15px;
+      }
+
+      footer {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="dark-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <h1>Welcome to NovaTech</h1>
+    <p>Innovative Technology Solutions for Modern Businesses</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#forms">Contact</a>
+    <a href="#demo">Demo</a>
+    <a href="#signup">Sign Up</a>
+    <a href="#careers">Careers</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Our Company</h2>
+    <p>NovaTech is a leading technology company specializing in software development, cloud computing, and AI-powered solutions. Our mission is to help businesses embrace digital transformation by building secure, scalable, and innovative systems. We work with startups and enterprises alike, providing tailored services that meet unique business challenges. At NovaTech, we believe in innovation, collaboration, and continuous learning to deliver exceptional results.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li><strong>Software Development:</strong> Custom web and mobile applications built with cutting-edge technologies.</li>
+      <li><strong>Cloud Solutions:</strong> Scalable cloud infrastructure for modern businesses.</li>
+      <li><strong>AI & Data Analytics:</strong> Smart insights through artificial intelligence and big data.</li>
+    </ul>
+  </section>
+
+  <section id="forms">
+    <h2>Contact Us</h2>
+    <form>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <section id="demo">
+    <h2>Request a Demo</h2>
+    <form>
+      <label for="demo-name">Full Name:</label>
+      <input type="text" id="demo-name" name="demo-name" required>
+
+      <label for="demo-email">Email:</label>
+      <input type="email" id="demo-email" name="demo-email" required>
+
+      <label for="product">Product of Interest:</label>
+      <input type="text" id="product" name="product">
+
+      <input type="submit" value="Request Demo">
+    </form>
+  </section>
+
+  <section id="signup">
+    <h2>Sign Up</h2>
+    <form>
+      <label for="signup-name">Full Name:</label>
+      <input type="text" id="signup-name" name="signup-name" required>
+
+      <label for="signup-email">Email:</label>
+      <input type="email" id="signup-email" name="signup-email" required>
+
+      <label for="signup-password">Password:</label>
+      <input type="password" id="signup-password" name="signup-password" required>
+
+      <input type="submit" value="Create Account">
+    </form>
+  </section>
+
+  <section id="careers">
+    <h2>Job Application</h2>
+    <form>
+      <label for="applicant-name">Full Name:</label>
+      <input type="text" id="applicant-name" name="applicant-name" required>
+
+      <label for="applicant-email">Email:</label>
+      <input type="email" id="applicant-email" name="applicant-email" required>
+
+      <label for="position">Position Applying For:</label>
+      <input type="text" id="position" name="position">
+
+      <label for="resume">Resume Link:</label>
+      <input type="text" id="resume" name="resume">
+
+      <input type="submit" value="Submit Application">
+    </form>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback</h2>
+    <form>
+      <label for="feedback-name">Name:</label>
+      <input type="text" id="feedback-name" name="feedback-name">
+
+      <label for="feedback-email">Email:</label>
+      <input type="email" id="feedback-email" name="feedback-email">
+
+      <label for="rating">Rating:</label>
+      <select id="rating" name="rating">
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+      </select>
+
+      <label for="comments">Comments:</label>
+      <textarea id="comments" name="comments" rows="5"></textarea>
+
+      <input type="submit" value="Submit Feedback">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 NovaTech. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+      const button = document.querySelector('.dark-toggle');
+      button.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+    }
+  </script>
+</body>
+</html>
